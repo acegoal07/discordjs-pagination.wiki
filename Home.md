@@ -19,7 +19,6 @@ This wiki is for @acegoal07/discordjs-paginaiton version 1.4.0 which is a rework
 .setPageList()
 .setButtonList()
 .setProgressBar()
-.enableAuthorIndependent()
 .enableAutoButton()
 .enableAutoDelButtons()
 .createPages()
