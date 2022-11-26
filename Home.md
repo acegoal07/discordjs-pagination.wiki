@@ -13,3 +13,62 @@
 
 This wiki is for @acegoal07/discordjs-paginaiton version 1.4.0 which is a rework of the package
 
+## Example
+```js
+const { Pagination } = require("@acegoal07/discordjs-pagination");
+
+// Message example
+new pagination().setPortal(message)
+   .setPageList([
+      new EmbedBuilder()
+         .setTitle("Embed 1")
+         .setDescription("page 1"),
+      new EmbedBuilder()
+         .setTitle("Embed 2")
+         .setDescription("page 2")
+   ])
+   .setButtonList([
+      new ButtonBuilder()
+         .setLabel(`1`)
+         .setStyle("Secondary")
+         .setCustomId(`1`),
+      new ButtonBuilder()
+         .setLabel(`2`)
+         .setStyle("Secondary")
+         .setCustomId(`2`)
+   ])
+   .paginate()
+
+// Interaction example
+new pagination().setPortal(interaction)
+   .setPageList([
+      new EmbedBuilder()
+         .setTitle("Embed 1")
+         .setDescription("page 1"),
+      new EmbedBuilder()
+         .setTitle("Embed 2")
+         .setDescription("page 2")
+   ])
+   .setButtonList([
+      new ButtonBuilder()
+         .setLabel(`1`)
+         .setStyle("Secondary")
+         .setCustomId(`1`),
+      new ButtonBuilder()
+         .setLabel(`2`)
+         .setStyle("Secondary")
+         .setCustomId(`2`)
+   ])
+   .paginate()
+
+// Interaction ephemeral examples
+   // way 1 sends a deferred interaction with it enabled
+   await deferReply({ephemeral: true})
+   new pagination().setInterface(interaction)
+      .setPageList([ ........
+
+   // way 2 sends an un-deferred interaction which is used to enable it
+   new pagination().setInterface(interaction, {interaction_ephemeral: true}) 
+      .setPageList([ ........
+```
+
