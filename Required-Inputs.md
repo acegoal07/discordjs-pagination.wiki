@@ -6,14 +6,17 @@ These settings are required for the pagination to run unless a way to run withou
 These are breakdowns of what the functions do and how to use them
 
 ***
-## `save(callback)`
+## `setPortal(portal, options)`
 **Parameters**
-* `callback` - An optional callback function which will turn the function into an asynchronous one
-
-**Returns**
-* Returns an instance of the `JsonEditor`
+* `portal` - This is the interface type either interaction or message
+* `options` - This is an object containing additional options for the pagination
 
 **Example**
 ```js
-file.save() // This is only needed if you are not using autosave
+// Message example
+.setPortal(message)
+// Interaction example
+.setPortal(interaction)
+// Options example
+.setPortal(interaction, {interaction_ephemeral})
 ```
