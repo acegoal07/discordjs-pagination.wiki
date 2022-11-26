@@ -64,11 +64,11 @@ new pagination().setPortal(interaction)
 // Interaction ephemeral examples
    // way 1 sends a deferred interaction with it enabled
    await deferReply({ephemeral: true})
-   new pagination().setInterface(interaction)
+   new pagination().setPortal(interaction)
       .setPageList([ ........
 
    // way 2 sends an un-deferred interaction which is used to enable it
-   new pagination().setInterface(interaction, {interaction_ephemeral: true}) 
+   new pagination().setPortal(interaction, {interaction_ephemeral: true}) 
       .setPageList([ ........
 ```
 
