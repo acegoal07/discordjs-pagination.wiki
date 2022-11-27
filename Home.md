@@ -14,11 +14,17 @@
 This wiki is for @acegoal07/discordjs-paginaiton version 1.4.0 which is a rework of the package
 
 ## Pagination functions
+
 ```js
-.setPortal()
+.setInterface()
 .setPageList()
 .setButtonList()
+.setTimeout()
 .setProgressBar()
+.enableReplyMessage()
+.enableAutoDelete()
+.enablePrivateReply()
+.enableAuthorIndependent()
 .enableAutoButton()
 .enableAutoDelButtons()
 .createPages()
