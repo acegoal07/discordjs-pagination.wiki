@@ -37,7 +37,7 @@ This wiki is for @acegoal07/discordjs-paginaiton version 1.4.0 which is a rework
 const { Pagination } = require("@acegoal07/discordjs-pagination");
 
 // Message example
-new pagination().setPortal(message)
+new Pagination().setPortal(message)
    .setPageList([
       new EmbedBuilder()
          .setTitle("Embed 1")
@@ -59,7 +59,7 @@ new pagination().setPortal(message)
    .paginate()
 
 // Interaction example
-new pagination().setPortal(interaction)
+new Pagination().setPortal(interaction)
    .setPageList([
       new EmbedBuilder()
          .setTitle("Embed 1")
@@ -83,11 +83,11 @@ new pagination().setPortal(interaction)
 // Interaction ephemeral examples
    // way 1 sends a deferred interaction with it enabled
    await deferReply({ephemeral: true})
-   new pagination().setPortal(interaction)
+   new Pagination().setPortal(interaction)
       .setPageList([ ........
 
    // way 2 sends an un-deferred interaction which is used to enable it
-   new pagination().setPortal(interaction, {interaction_ephemeral: true}) 
+   new Pagination().setPortal(interaction, {interaction_ephemeral: true}) 
       .setPageList([ ........
 ```
 
