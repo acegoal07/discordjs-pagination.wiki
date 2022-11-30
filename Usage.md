@@ -1,5 +1,3 @@
-> These are the functions that are used to setup the pagination
-
 # Required functions breakdown
 > These are breakdowns of what the functions do and how to use them
 * <a href="#setPortal">`setPortal`</a> - This is used to set the way the pagination is going to interact with discord.js
