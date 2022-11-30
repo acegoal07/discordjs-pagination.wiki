@@ -101,3 +101,24 @@ new Pagination()
    .setButtonList(buttonList)
    .paginate();
 ```
+
+# Option functions breakdown
+> This is a breakdown of functions that are used to enable or edit options
+* <a href="#setTimeout">`setTimeout`</a> - This options is used to edit the default time before the buttons are disabled on the pagination
+
+***
+## `setTimeout`
+> This options is used to edit the default time before the buttons are disabled on the pagination
+
+**Parameters**
+* `timeout` - This is the amount of time in milesconds
+
+**Example**
+```js
+new Pagination()
+   .setPortal()
+   .setPageList(pageList)
+   .setButtonList(buttonList)
+   .setTimeout(15000)
+   .paginate();
+```
