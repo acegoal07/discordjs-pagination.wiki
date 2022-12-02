@@ -106,7 +106,12 @@ new Pagination()
 > This is a breakdown of functions that are used to enable or edit options
 * <a href="#setTimeout">`setTimeout`</a> - This options is used to edit the default time before the buttons are disabled on the pagination
 * <a href="#setProgressBar">`setProgressBar`</a> - This option is used to enable the progessbar on the pagination and also edit the settings
-* <a href="#enableReplyMessage">`enableReplyMessage`</a> - This function enables replyMessage for the pagaintion
+* <a href="#enableReplyMessage">`enableReplyMessage`</a> - This function enables replyMessage for the pagination
+* <a href="#enableAutoDelete">`enableAutoDelete`</a> - This function enables auto delete for paginations meaning when the timeout ends the pagination is deleted automatically
+* <a href="#enablePrivateReply">`enablePrivateReply`</a> - This function private reply which makes it so all paginations are sent as private messages to the user
+* <a href="#enableAuthorIndependent">`enableAuthorIndependent`</a> - This function enables author independent which makes it so only the user of the pagination can use the buttons
+* <a href="#enableAutoButton">`enableAutoButton`</a> - This function enables autoButton which automattic creates and layouts out buttons depending on how many pages you provided
+* <a href="#enableSelectMenu">`enableSelectMenu`</a> - This function enables selectMenu which replaces the buttons as the way traversing the pages
 
 ***
 ## `setTimeout`
@@ -129,7 +134,7 @@ new Pagination()
 
 ***
 ## `setProgressBar`
->  This option is used to enable the progessbar on the pagination and also edit the settings
+> This option is used to enable the progessbar on the pagination and also edit the settings
 
 **Parameters**
 * `slider` - This is an optional setting to change the slider icons used
@@ -153,7 +158,7 @@ new Pagination()
 
 ***
 ## `enableReplyMessage`
->  This function enables replyMessage for the pagaintion
+> This function enables replyMessage for the pagaintion
 
 **Info**
 > This setting can't be used with interaction paginations as they are already reply as default 
@@ -167,6 +172,102 @@ new Pagination()
 
    // Enables replyMessage
    .enableReplyMessage()
+
+   .paginate();
+```
+## `enableAutoDelete`
+> This function enables auto delete for paginations meaning when the timeout ends the pagination is deleted automatically
+
+**Example**
+```js
+new Pagination()
+   .setPortal()
+   .setPageList(pageList)
+   .setButtonList(buttonList)
+
+   // Enables autoDelete
+   .enableAutoDelete()
+
+   .paginate();
+```
+## `enablePrivateReply`
+> This function enables private reply which makes it so all paginations are sent as private messages to the user
+
+**Example**
+```js
+new Pagination()
+   .setPortal()
+   .setPageList(pageList)
+   .setButtonList(buttonList)
+
+   // Enables privateReply
+   .enablePrivateReply()
+
+   .paginate();
+```
+## `enableAuthorIndependent`
+> This function enables author independent which makes it so only the user of the pagination can use the buttons
+
+**Example**
+```js
+new Pagination()
+   .setPortal()
+   .setPageList(pageList)
+   .setButtonList(buttonList)
+
+   // Enables author independent
+   .enableAuthorIndependent()
+
+   .paginate();
+```
+## `enableAutoButton`
+> This function enables autoButton which automattic creates and layouts out buttons depending on how many pages you provided
+
+**Info**
+> This setting replaces the required function buttonList because when enables it creates a button list when running
+
+**Example**
+```js
+new Pagination()
+   .setPortal()
+   .setPageList(pageList)
+
+   // Enable autoButton without delete button
+   .enableAutoButton()
+
+   // Enable autoButton with delete button
+   .enableAutoButton(true)
+
+   .paginate();
+```
+## `enableSelectMenu`
+> This function enables selectMenu which replaces the buttons as the way traversing the pages
+
+**Parameters**
+* `labels` - This option allows you to provide an array with custom names for the selectMenu
+* `useTitle` - This option allows you to make it so the pagination grabs the titles of the pages and use them as the names for selectMenu
+
+**Example**
+```js
+new Pagination()
+   .setPortal()
+   .setPageList(pageList)
+
+   // Enable selectMenu without any options
+   .enableSelectMenu()
+
+   // Enable selectMenu with custom labels
+   .enableSelectMenu({
+      labels: [
+         "page 1",
+         "page 2",
+         "page 3",
+         "page 4"
+      ]
+   })
+   
+   // Enable selectMenu with useTitle enabled
+   .enableSelectMenu({useTitle: true})
 
    .paginate();
 ```
