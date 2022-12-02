@@ -100,16 +100,20 @@ new Pagination()
    .paginate();
 ```
 
+***
+
 # Option functions breakdown
 > This is a breakdown of functions that are used to enable or edit options
 * <a href="#setTimeout">`setTimeout`</a> - This options is used to edit the default time before the buttons are disabled on the pagination
+* <a href="#setProgressBar">`setProgressBar`</a> - This option is used to enable the progessbar on the pagination and also edit the settings
+* <a href="#enableReplyMessage">`enableReplyMessage`</a> - This function enables replyMessage for the pagaintion
 
 ***
 ## `setTimeout`
 > This options is used to edit the default time before the buttons are disabled on the pagination
 
 **Parameters**
-* `timeout` - This is the amount of time in milesconds
+* `timeout` - This is the amount of time in milliseconds
 
 **Example**
 ```js
@@ -117,6 +121,52 @@ new Pagination()
    .setPortal()
    .setPageList(pageList)
    .setButtonList(buttonList)
+
    .setTimeout(15000)
+
+   .paginate();
+```
+
+***
+## `setProgressBar`
+>  This option is used to enable the progessbar on the pagination and also edit the settings
+
+**Parameters**
+* `slider` - This is an optional setting to change the slider icons used
+* `bar` - This is an optional setting to change the bar icons used
+
+**Example**
+```js
+new Pagination()
+   .setPortal()
+   .setPageList(pageList)
+   .setButtonList(buttonList)
+
+   // Enabled without custom icons
+   .setProgressBar()
+
+   // Enabled with custom icons
+   .setProgressBar({slider: "▣", bar: "▢"})
+
+   .paginate();
+```
+
+***
+## `enableReplyMessage`
+>  This function enables replyMessage for the pagaintion
+
+**Info**
+> This setting can't be used with interaction paginations as they are already reply as default 
+
+**Example**
+```js
+new Pagination()
+   .setPortal()
+   .setPageList(pageList)
+   .setButtonList(buttonList)
+
+   // Enables replyMessage
+   .enableReplyMessage()
+
    .paginate();
 ```
