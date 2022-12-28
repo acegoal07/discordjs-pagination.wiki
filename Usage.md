@@ -112,6 +112,7 @@ new Pagination()
 * <a href="#enableAuthorIndependent">`enableAuthorIndependent`</a> - This function enables author independent which makes it so only the user of the pagination can use the buttons
 * <a href="#enableAutoButton">`enableAutoButton`</a> - This function enables autoButton which automattic creates and layouts out buttons depending on how many pages you provided
 * <a href="#enableSelectMenu">`enableSelectMenu`</a> - This function enables selectMenu which replaces the buttons as the way traversing the pages
+* <a href="#disableDisabledButtons">`disableDisabledButtons`</a> - Disables the buttons being disabled and re applied to the pagination after the timeout ends
 
 ***
 ## `setTimeout`
@@ -268,6 +269,22 @@ new Pagination()
    
    // Enable selectMenu with useTitle enabled
    .enableSelectMenu({useTitle: true})
+
+   .paginate();
+```
+
+***
+## `disableDisabledButtons`
+> Disables the buttons being disabled and re applied to the pagination after the timeout ends
+
+**Example**
+```js
+new Pagination()
+   .setPortal()
+   .setPageList(pageList)
+   .setButtonList(buttonList)
+
+   .disableDisabledButtons()
 
    .paginate();
 ```
