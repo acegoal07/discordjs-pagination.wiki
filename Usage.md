@@ -11,7 +11,7 @@
 
 **Parameters**
 * `portal` - This is the interface type either interaction or message
-* `options` - This is an object containing additional options for the pagination
+* `settings` - This is an object containing additional settings for the pagination
 
 **Example**
 ```js
@@ -19,7 +19,7 @@
 .setPortal(message)
 // Interaction example
 .setPortal(interaction)
-// Options example
+// Settings example
 .setPortal(interaction, {interaction_ephemeral})
 ```
 
