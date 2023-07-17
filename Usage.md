@@ -89,8 +89,7 @@ const pageList = [
 
 ***
 ## `setImageList`
-> This is used to set the images for the pagination
-> This replace setPageList
+> This is used to set the images for the pagination, This replace setPageList
 
 **Parameters**
 * `imageList` - This is an array of AttachmentBuilders
