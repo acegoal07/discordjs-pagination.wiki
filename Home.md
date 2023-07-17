@@ -90,5 +90,13 @@ new Pagination().setPortal(interaction)
    // way 2 sends an un-deferred interaction which is used to enable it
    new Pagination().setPortal(interaction, {interaction_ephemeral: true}) 
       .setPageList([ ........
+
+// How to used setImageList instead of setPageList
+// to use images you just replace the setPageList with
+// setImageList
+   .setImageList([
+       new AttachmentBuilder(url),
+       new AttachmentBuilder(path)
+   ])
 ```
 
