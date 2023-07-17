@@ -62,7 +62,7 @@ const ButtonList = [
 > This is used to set the pages used in the pagination
 
 **Parameters**
-* `pageList` - This is the interface type either interaction or message
+* `pageList` - This is an array of EmbedBuilders
 
 **Example**
 ```js
@@ -84,6 +84,29 @@ const pageList = [
    new EmbedBuilder()
       .setTitle("Page 2")
       .setDescription("This is page 2")
+])
+```
+
+***
+## `setImageList`
+> This is used to set the images for the pagination
+> This replace setPageList
+
+**Parameters**
+* `imageList` - This is an array of AttachmentBuilders
+
+**Example**
+```js
+// Using const
+const imageList = [
+   new AttachmentBuilder("url"),
+   new AttachmentBuilder("path")
+]
+.setImageList(imageList)
+// Inline
+.setImageList([
+   new AttachmentBuilder("url"),
+   new AttachmentBuilder("path")
 ])
 ```
 
