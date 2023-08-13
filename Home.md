@@ -14,7 +14,7 @@
 ## Pagination functions
 
 ```js
-.setInterface()
+.setPortal()
 .setPageList()
 .setImageList()
 .setButtonList()
