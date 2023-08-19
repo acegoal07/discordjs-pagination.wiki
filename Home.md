@@ -89,7 +89,7 @@ new Pagination().setPortal(interaction)
    new Pagination().setPortal(interaction, {interaction_ephemeral: true}) 
       .setPageList([ ........
 
-// How to used setImageList instead of setPageList
+// How to use setImageList instead of setPageList
 // to use images you just replace the setPageList with
 // setImageList
    .setImageList([
