@@ -26,8 +26,6 @@
 .enableAuthorIndependent()
 .enableAutoButton()
 .enableAutoDelButtons()
-.createPages()
-.createButtons()
 .paginate()
 ```
 
