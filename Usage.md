@@ -3,6 +3,7 @@
 * <a href="#setPortal">`setPortal`</a> - This is used to set the way the pagination is going to interact with discord.js
 * <a href="#setButtonList">`setButtonList`</a> - This is used to set the buttons to be used by the pagination
 * <a href="#setPageList">`setPageList`</a> - This is used to set the pages used in the pagination
+* <a href="#setImageList">`setImageList`</a> - This is used to set the images used for the pagination 
 * <a href="#paginate">`paginate`</a> - This is used run the pagination
 
 ***
