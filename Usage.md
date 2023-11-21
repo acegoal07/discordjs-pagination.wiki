@@ -128,7 +128,7 @@ new Pagination()
 # Option functions breakdown
 > This is a breakdown of functions that are used to enable or edit options
 * <a href="#setTimeout">`setTimeout`</a> - This options is used to edit the default time before the buttons are disabled on the pagination
-* <a href="#setProgressBar">`setProgressBar`</a> - This option is used to enable the progessbar on the pagination and also edit the settings
+* <a href="#setProgressBar">`setProgressBar`</a> - This option is used to enable the progressbar on the pagination and also edit the settings
 * <a href="#enableReplyMessage">`enableReplyMessage`</a> - This function enables replyMessage for the pagination
 * <a href="#enableAutoDelete">`enableAutoDelete`</a> - This function enables auto delete for paginations meaning when the timeout ends the pagination is deleted automatically
 * <a href="#enablePrivateReply">`enablePrivateReply`</a> - This function private reply which makes it so all paginations are sent as private messages to the user
@@ -158,7 +158,7 @@ new Pagination()
 
 ***
 ## `setProgressBar`
-> This option is used to enable the progessbar on the pagination and also edit the settings
+> This option is used to enable the progressbar on the pagination and also edit the settings
 
 **Parameters**
 * `slider` - This is an optional setting to change the slider icons used
@@ -182,7 +182,7 @@ new Pagination()
 
 ***
 ## `enableReplyMessage`
-> This function enables replyMessage for the pagaintion
+> This function enables replyMessage for the pagination
 
 **Info**
 > This setting can't be used with interaction paginations as they are already reply as default 
