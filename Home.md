@@ -18,6 +18,7 @@
 .setPageList()
 .setImageList()
 .setButtonList()
+.setAttachmentList()
 .setTimeout()
 .setProgressBar()
 .enableReplyMessage()
@@ -95,4 +96,3 @@ new Pagination().setPortal(interaction)
        new AttachmentBuilder(path)
    ])
 ```
-
