@@ -111,6 +111,7 @@ Available options:
 - `interactionEphemeral` (boolean, default: `false`)
 - `authorSpecific` (boolean, default: `false`)
 - `loop` (boolean, default: `false`)
+- `autoDeleteButton` (boolean, default: `false`)
 
 ### `.setPages(pages)`
 
