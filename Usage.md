@@ -112,6 +112,7 @@ Available options:
 - `authorSpecific` (boolean, default: `false`)
 - `loop` (boolean, default: `false`)
 - `autoDeleteButton` (boolean, default: `false`)
+- `messageResponseType` (`reply` or `send`, default: `send`)
 
 ### `.setPages(pages)`
 
